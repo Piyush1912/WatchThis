@@ -24,7 +24,7 @@ similarity=pickle.load(open('similarity.pkl','rb'))
 
 st.title('Movie recommendation System')
 selected_movie_name = st.selectbox(
-    "How would you like to be contacted?",
+    "Select a movie for more similar recommendations",
     movie['title_x'].values,
 )
 if st.button("Recommend"):
